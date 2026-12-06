@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Domain\UsersManagement.Domain.csproj" />
+    <ProjectReference Include="..\domain\UsersManagement.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -18,3 +18,4 @@
   </ItemGroup>
 
 </Project>
+
